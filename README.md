@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.9%2B-green)
 ![Educational Project](https://img.shields.io/badge/Educational-Only-blue)
+[![Version](https://img.shields.io/badge/Version-v1.0.0-orange?style=flat)](https://github.com/A-z-exe/bitcoin-key-educational-tool/releases)
 ![CI](https://github.com/A-z-exe/bitcoin-key-educational-tool/actions/workflows/ci.yml/badge.svg)
 
 ابزاری **صرفاً آموزشی** برای دیدن این‌که یک کلید خصوصی بیت‌کوین چطور ساخته می‌شود،
